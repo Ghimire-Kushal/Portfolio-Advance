@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-gilroy);
+  --font-mondwest: var(--font-gilroy);
+}
+
+/* ── Base ───────────────────────────────────────────────── */
+:root {
+  --background: #ffffff;
+  --foreground: #051A24;
+}
+
+html {
+  overflow-x: clip;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-gilroy), Arial, Helvetica, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Marquee ────────────────────────────────────────────── */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+@media (max-width: 768px) {
+  .animate-marquee { animation-duration: 12s; }
+}
+
+/* ── Fade In Up ─────────────────────────────────────────── */
+@keyframes fadeInUp {
+  0%   { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+
+  .animate-fade-in-up {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* ── Corner border (keep existing) ─────────────────────── */
+.custom-corner-border {
+  position: relative;
+  border: none !important;
+  box-sizing: border-box;
+}
+.custom-corner-border::before,
+.custom-corner-border::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-color: #cbd5e1;
+  border-style: solid;
+  border-width: 0;
+  box-sizing: border-box;
+  z-index: 1;
+}
+.custom-corner-border::before { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; }
+.custom-corner-border::after  { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; }
