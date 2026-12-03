@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 /* ── Contact info ──────────────────────────────────────── */
 const contactInfo = {
-  email: 'lajusammagar3@gmail.com',
+  email: 'kushal.upr@gmail.com',
 };
 
 export default function Contact() {
@@ -46,7 +46,7 @@ export default function Contact() {
 
           <div className="flex flex-wrap gap-3 mt-10">
             <Link
-              href="https://github.com/lajusam"
+              href="https://github.com/Ghimire-Kushal"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub profile"
@@ -56,7 +56,7 @@ export default function Contact() {
             </Link>
 
             <Link
-              href="https://www.linkedin.com/in/bibek-magar-2aa612340/"
+              href="https://www.linkedin.com/in/kushal-ghimire-9448093b1/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn profile"

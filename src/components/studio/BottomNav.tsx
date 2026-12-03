@@ -9,7 +9,7 @@ export default function BottomNav() {
       style={{ boxShadow: '0 2px 8px rgba(0,0,0,0.08), 0 8px 32px rgba(0,0,0,0.12)' }}
     >
       <span className="font-mondwest text-xl font-semibold text-[#051A24]" style={{ lineHeight: 1 }}>
-        BM
+        KG
       </span>
       <div className="w-px h-4 bg-[#051A24]/20" />
       <Link
