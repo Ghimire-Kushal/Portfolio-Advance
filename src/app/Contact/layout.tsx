@@ -1,6 +1,6 @@
 export const metadata = {
-  title: 'Contact | Bibek Magar',
-  description: 'Get in touch with Bibek Magar about a project, collaboration, or question.',
+  title: 'Contact | Kushal Ghimire',
+  description: 'Get in touch with Kushal Ghimire about a project, collaboration, or question.',
 };
 
 export default function ContactLayout({

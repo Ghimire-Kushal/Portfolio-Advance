@@ -222,7 +222,7 @@ export default function Home() {
               style={{ animationDelay: '0.2s' }}
             >
               <BlurText
-                text="Bibek Magar"
+                text="Kushal Ghimire"
                 delay={150}
                 animateBy="letters"
                 direction="top"
@@ -334,8 +334,8 @@ export default function Home() {
             <div className="lg:hidden mt-0">
               <TiltedCard
                 imageSrc="/photos/tiltedcard.jpg"
-                altText="Bibek Magar"
-                captionText="Bibek Magar"
+                altText="Kushal Ghimire"
+                captionText="Kushal Ghimire"
                 containerHeight="380px"
                 containerWidth="290px"
                 imageHeight="380px"
@@ -423,18 +423,18 @@ export default function Home() {
         {/* ── FOOTER ────────────────────────────────────── */}
         <footer className="w-full max-w-6xl mx-auto px-6 mt-24 pb-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-t border-slate-100 pt-8">
           <div className="flex flex-col gap-1">
-            <span className="font-mondwest text-lg text-[#051A24]">Bibek Magar</span>
+            <span className="font-mondwest text-lg text-[#051A24]">Kushal Ghimire</span>
             <span className="text-sm text-[#051A24]/50">Kathmandu, Nepal</span>
           </div>
           <div className="flex gap-6">
-            <a href="https://github.com/lajusam" target="_blank" rel="noopener noreferrer"
+            <a href="https://github.com/Ghimire-Kushal" target="_blank" rel="noopener noreferrer"
               className="text-sm text-[#051A24]/60 hover:text-[#051A24] transition-colors">GitHub</a>
-            <a href="https://www.linkedin.com/in/bibek-magar-2aa612340/" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.linkedin.com/in/kushal-ghimire-9448093b1/" target="_blank" rel="noopener noreferrer"
               className="text-sm text-[#051A24]/60 hover:text-[#051A24] transition-colors">LinkedIn</a>
-            <a href="mailto:lajusammagar3@gmail.com"
+            <a href="mailto:kushal.upr@gmail.com" target="_blank" rel="noopener noreferrer"
               className="text-sm text-[#051A24]/60 hover:text-[#051A24] transition-colors">Email</a>
           </div>
-          <span className="text-xs text-[#051A24]/30">© {new Date().getFullYear()} Bibek Magar</span>
+          <span className="text-xs text-[#051A24]/30">© {new Date().getFullYear()} Kushal Ghimire</span>
         </footer>
 
 
@@ -462,7 +462,7 @@ export default function Home() {
             firstContent={
               <Image
                 src="/photos/tiltedcard.jpg"
-                alt="Bibek Magar"
+                alt="Kushal Ghimire"
                 fill
                 sizes="(max-width: 1023px) 290px, 420px"
                 className="object-cover"
@@ -472,7 +472,7 @@ export default function Home() {
             secondContent={
               <Image
                 src="/photos/titlecard2.JPG"
-                alt="Bibek Magar hover"
+                alt="Kushal Ghimire hover"
                 fill
                 sizes="(max-width: 1023px) 290px, 420px"
                 className="object-cover"

@@ -141,7 +141,7 @@ export default function Hackathons() {
 
       {/* Footer Section */}
       <footer className="flex w-full items-center justify-center p-4 border-t border-white/[.15] bg-[#0d0e1a] text-white/50 text-sm font-light mt-0">
-        <p>&copy; {new Date().getFullYear()} Bibek Magar. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Kushal Ghimire. All rights reserved.</p>
       </footer>
     </>
   );

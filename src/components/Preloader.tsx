@@ -53,7 +53,7 @@ export default function Preloader() {
 
   if (!loading) return null;
 
-  const name = 'Bibek Magar';
+  const name = 'Kushal Ghimire';
 
   return (
     <div

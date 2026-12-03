@@ -49,7 +49,7 @@ export default function SiteShell({ children }: Readonly<{ children: React.React
   return (
     <>
       <header className="sticky top-0 z-50 flex w-full items-center justify-between px-4 py-2 md:px-8 md:py-3 bg-white/80 backdrop-blur-sm border-b border-slate-100">
-        <Link href="/" aria-label="Bibek Magar home">
+        <Link href="/" aria-label="Kushal Ghimire home">
           <Image
             src="/logo/BM2.png"
             alt="BM Logo"
