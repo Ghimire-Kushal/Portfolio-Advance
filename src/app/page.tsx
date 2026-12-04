@@ -28,39 +28,40 @@ const shadowCard =
 /* ── Data ───────────────────────────────────────────────── */
 const projects = [
   {
-    id: 1, number: '01', title: 'TRUVA',
-    description: 'Web3 Trust & Reputation Platform',
+    id: 1, number: '01', title: 'Swastha Nepal',
+    description: 'AI-Powered Health Monitoring Platform',
     techstack: ['/techstack/react.svg', '/techstack/nextjs.svg'],
-    imageSrc: '/solutions/truva.png',
-    link: 'https://www.truva-x.tech/',
+    imageSrc: '/solutions/swastha.jpeg',
+    link: 'https://swastha-nepal.vercel.app/',
   },
   {
-    id: 2, number: '02', title: 'Jana Sunuwaai',
-    description: 'AI-Powered Pothole Detection & Reporting',
+    id: 2, number: '02', title: 'Apollo College LMS',
+    description: 'Learning Management System for Colleges',
     techstack: ['/techstack/python.svg', '/techstack/openai.svg'],
-    imageSrc: '/solutions/janasunuwaii.png',
+    imageSrc: '/solutions/Apollo.jpeg',
+    link: 'https://college-lms-eight.vercel.app/login',
+  },
+  {
+    id: 3, number: '03', title: 'Personal Data Tracker',
+    description: 'Build Android APKs from web apps and track personal data, as well as convert web apps into Android APK files for distribution on the Google Play Store or direct installation on Android devices.',
+    techstack: ['/techstack/react.svg', '/techstack/nextjs.svg', '/techstack/javascript.svg'],
+    imageSrc: '/solutions/APk.jpeg',
     link: '#',
   },
-  {
-    id: 3, number: '03', title: 'GovFund Nepal',
-    description: 'Blockchain-Based Budget Transparency Platform',
+   {
+    id: 4, number: '04', title: 'HealthTracker',
+    description: 'A web application that allows users to track their health metrics, set goals, and monitor progress over time. It provides insights and recommendations based on the collected data, Monitoring the health records.',
     techstack: ['/techstack/react.svg', '/techstack/nextjs.svg', '/techstack/javascript.svg'],
-    imageSrc: '/solutions/Govfund.png',
-    link: 'https://govfund-nepal.vercel.app/',
+    imageSrc: '/solutions/codefest.png',
+    link: 'https://genetics-six.vercel.app/',
   },
-  {
-    id: 4, number: '04', title: 'Civic Complaint Box',
-    description: 'Decentralized Citizen Feedback Platform',
-    techstack: ['/techstack/nextjs.svg', '/techstack/react.svg', '/techstack/javascript.svg'],
-    imageSrc: '/solutions/civicomplain.png',
-    link: 'https://civic-complaint-box.vercel.app/',
-  },
+  
 ];
 
-const marqueeItems = ['React', 'Next.js', 'Python', 'JavaScript', 'Node.js', 'Solana', 'TypeScript', 'AI/ML'];
+const marqueeItems = ['React', 'Next.js', 'Python', 'JavaScript', 'Node.js', 'TypeScript', 'AI/ML'];
 
 const devSkills = ['Next.js', 'Node.js', 'JavaScript', 'React', 'CSS', 'Supabase', 'MySQL', 'Rust', 'MongoDB'];
-const focusAreas = ['Web3', 'AI & Computer Vision', 'Civic Technology', 'Developer Tools'];
+const focusAreas = ['Full-Stack Applications', 'AI & Computer Vision', 'Civic Technology', 'Developer Tools'];
 
 /* ── CSS Marquee ────────────────────────────────────────── */
 function TechMarquee() {
@@ -190,7 +191,7 @@ export default function Home() {
   }, [reducedMotion]);
 
   const bentoGrid = [
-    { gridColumn: "1 / 4", gridRow: "1 / 3", size: "large" }, // Project 1: TRUVA
+    { gridColumn: "1 / 4", gridRow: "1 / 3", size: "large" }, // Project 1: Swastha Nepal
     { gridColumn: "4 / 7", gridRow: "1 / 2", size: "medium" }, // Project 2: Jana Sunuwaai
     { gridColumn: "4 / 6", gridRow: "2 / 3", size: "medium" }, // Project 3: GovFund Nepal
     { gridColumn: "6 / 7", gridRow: "2 / 3", size: "small" }, // Project 4: Civic Complaint
@@ -214,7 +215,7 @@ export default function Home() {
               className={`font-mono text-xs md:text-sm text-[#051A24]/50 mb-3 tracking-widest uppercase ${heroInView ? 'animate-fade-in-up' : 'opacity-0'}`}
               style={{ animationDelay: '0.1s' }}
             >
-              Full-Stack Developer · Web3 Builder
+              Full-Stack Developer · Problem Solver
             </p>
 
             <div
@@ -236,7 +237,7 @@ export default function Home() {
               style={{ animationDelay: '0.35s' }}
             >
               <TrueFocus
-                sentence="Full-Stack Developer Web3 Builder Problem Solver"
+                sentence="Full-Stack Developer Problem Solver"
                 manualMode={false}
                 blurAmount={2}
                 borderColor="#051A24"
@@ -286,9 +287,9 @@ export default function Home() {
               <div className="relative p-6 rounded-2xl bg-white custom-corner-border" style={{ boxShadow: shadowCard }}>
                 <h3 className="text-[#051A24] font-semibold text-lg tracking-wide mb-3">DEVELOP</h3>
                 <p className="text-[#051A24]/60 text-sm mt-2 leading-relaxed mb-5">
-                  Full stack developer based in Kathmandu, Nepal — building on the web and on-chain.
+                  Full stack developer based in Kathmandu, Nepal — building useful web applications.
                   I work across the full stack with React, Next.js, Node, and TypeScript,
-                  and I&apos;m deeply into Web3 and Solana.
+                  creating practical solutions for people and communities.
                 </p>
                 <h4 className="text-[#051A24] font-semibold mb-3 text-sm uppercase tracking-wider">Skillset &amp; tools</h4>
                 <div className="flex flex-wrap gap-2" ref={skillsDevRef}>
@@ -303,8 +304,8 @@ export default function Home() {
               <div className="relative p-6 rounded-2xl bg-white custom-corner-border" style={{ boxShadow: shadowCard }}>
                 <h3 className="text-[#051A24] font-semibold text-lg tracking-wide mb-3">PROJECTS &amp; IMPACT</h3>
                 <p className="text-[#051A24]/60 text-sm mt-2 leading-relaxed mb-5">
-                  I build Web2 and Web3 products — full-stack apps, decentralized systems,
-                  and research-driven ML tools. Pragmatic, production-ready solutions.
+                  I build full-stack applications, civic technology, and research-driven ML tools.
+                  Pragmatic, production-ready solutions.
                 </p>
                 <h4 className="text-[#051A24] font-semibold mb-3 text-sm uppercase tracking-wider">Areas of focus</h4>
                 <div className="flex flex-wrap gap-2" ref={skillsConRef}>

@@ -14,8 +14,8 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: 4, label: 'Featured projects' },
-  { value: 1, label: 'Kathford Ideathon first prize' },
+  { value: 7, label: 'Featured projects' },
+  { value: 1, label: 'Codefest, Hackerthon Success', suffix: '+' },
   { value: 600, label: 'Startup applicants', suffix: '+' },
 ];
 

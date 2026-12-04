@@ -40,14 +40,6 @@ const experiences = [
     description: 'Participated in various codefests and hackathons, collaborating with diverse teams to create innovative solutions. These experiences enhanced my problem-solving abilities and exposed me to different approaches in software development.',
     logo: '/exp_logos/hackathon.svg',
   },
-  // {
-  //   id: 5,
-  //   title: 'Web3 Builder & Bounty Participant',
-  //   company: 'Blockchain Ecosystem',
-  //   year: '2083 – Present',
-  //   description: 'Began exploring Web3 technologies, focusing on blockchain fundamentals, decentralized applications, and the emerging digital economy. Actively participated in multiple bounty programs organized by Superteam Nepal, earning recognition and rewards through successful project contributions and technical solutions.',
-  //   logo: '/exp_logos/web3.svg',
-  // },
   {
     id: 6,
     title: 'Startup Program Participant',

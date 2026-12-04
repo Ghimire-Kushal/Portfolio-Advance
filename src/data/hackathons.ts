@@ -20,33 +20,33 @@ export const hackathons: Hackathon[] = [
   {
     name: 'Superteam Nepal Startup Pokhara',
     description:
-      'Selected among Top 20 from 600+ applicants. Collaborated on TRUVA, a Web3 trust and reputation platform built on Solana with on-chain attestations and reputation scoring.',
+      'Selected among Top 20 from 600+ applicants. Collaborated on TRUVA, a trust and reputation platform with attestations and reputation scoring.',
     date: '2083',
     outcome: 'winner',
-    tech: ['Next.js', 'TypeScript', 'Rust', 'Solana'],
+    tech: ['Next.js', 'TypeScript', 'Rust'],
   },
   {
-    name: 'Web3 Bounty — Superteam Nepal',
+    name: 'Superteam Nepal Bounty Program',
     description:
-      'Participated in multiple bounty programs organized by Superteam Nepal, delivering smart contract solutions and decentralized application components.',
+      'Participated in multiple bounty programs organized by Superteam Nepal, delivering software solutions and application components.',
     date: '2083',
     outcome: 'runner-up',
-    tech: ['Solana', 'Rust', 'React', 'IPFS'],
+    tech: ['Rust', 'React'],
   },
   {
     name: 'Civic Tech Hackathon',
     description:
-      'Built GovFund Nepal — a blockchain-based government budget transparency platform recording allocations and milestones on-chain for public accountability.',
+      'Built GovFund Nepal, a government budget transparency platform recording allocations and milestones for public accountability.',
     date: '2082',
     outcome: 'participant',
-    tech: ['React', 'Node.js', 'MongoDB', 'Solana'],
+    tech: ['React', 'Node.js', 'MongoDB'],
   },
   {
     name: 'Innovation League',
     description:
-      'Developed a decentralized citizen complaint system (Civic Complaint Box) with IPFS document storage and Solana-based community voting.',
+      'Developed a citizen complaint system (Civic Complaint Box) with document storage and community voting.',
     date: '2082',
     outcome: 'participant',
-    tech: ['Next.js', 'React', 'IPFS', 'Solana'],
+    tech: ['Next.js', 'React'],
   },
 ];
