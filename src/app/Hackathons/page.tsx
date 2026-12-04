@@ -10,9 +10,9 @@ import HackathonEntry from "./HackathonEntry";
 import ScrollReveal from "@/components/ScrollReveal";
 
 const GALLERY_ITEMS = [
-  { image: '/hackathons/ideathon1.jpg', text: 'Kathford Ideathon' },
-  { image: '/hackathons/aihack.jpg', text: 'AI Hack' },
-  { image: '/hackathons/aihack1.jpg', text: 'AI Hack' },
+  { image: '/hackathons/ideathon1.jpg', text: 'Group Members ' },
+  { image: '/hackathons/aihack.jpg', text: 'CodeFest Team' },
+  { image: '/hackathons/aihack1.jpg', text: 'My team members' },
 ];
 
 const hackathonEntriesData = [
