@@ -7,12 +7,6 @@ export type Certificate = {
 };
 
 export const certificates: Certificate[] = [
-  // {
-  //   title: 'First Position — Ideathon, KathFest 3.0',
-  //   issuer: 'Kathford International College of Engineering and Management',
-  //   date: '2082',
-  //   description: 'Awarded for outstanding achievement in securing first position at the Ideathon organized during KathFest 3.0.',
-  //   image: '/certificate/kathfest-ideathon-first-position.jpeg',
   // },
   // {
   //   title: 'Web Development Bootcamp',

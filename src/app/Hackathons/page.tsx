@@ -56,16 +56,7 @@ const hackathonEntriesData = [
     trophyType: "special",
     techStackIcons: ['/techstack/javascript.svg'],
   },
-  {
-    entryNumber: "05",
-    title: "Civic Complaint Box",
-    award: "Featured Project",
-    description: "Citizen Feedback Platform. Enables citizens to submit, track, and verify civic complaints. Features community voting and clear status updates.",
-    imageSrc: '/solutions/civicomplain.png',
-    projectLink: "https://civic-complaint-box.vercel.app/",
-    trophyType: "special",
-    techStackIcons: ['/techstack/nextjs.svg','/techstack/react.svg'],
-  }
+  
 ];
 
 export default function Hackathons() {
